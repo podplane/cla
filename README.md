@@ -5,7 +5,7 @@ This repository contains the contributor license agreements used for contributio
 - [Individual CLA](podplane-icla.md) ([PDF](podplane-icla.pdf))
 - [Corporate CLA](podplane-ccla.md) ([PDF](podplane-ccla.pdf))
 
-Covered projects include, without limitation, Podplane, Nstance, Netsy, Easy OIDC, puidv7, Terraform/OpenTofu modules, Kubernetes operators, SDKs, websites, documentation, and related software owned or managed by Nadrama Pty Ltd.
+Covered projects include, without limitation, Podplane, Nstance, Netsy, Truster, puidv7, Terraform/OpenTofu modules, Kubernetes operators, SDKs, websites, documentation, and related software owned or managed by Nadrama Pty Ltd.
 
 The CLA documents in this repository are derived from [Apache Software Foundation contributor agreement templates](https://www.apache.org/licenses/contributor-agreements.html).
 
