@@ -1,10 +1,11 @@
-.PHONY: help pdf check setup
+.PHONY: help pdf check precommit setup
 
 help:
 	@echo "Targets:"
-	@echo "  make setup  Install the pre-commit hook"
-	@echo "  make pdf    Regenerate PDFs from their respective Markdown files"
-	@echo "  make check  Regenerate PDFs and fail if their text is not up to date"
+	@echo "  make setup      Install the pre-commit hook"
+	@echo "  make pdf        Regenerate PDFs from their respective Markdown files"
+	@echo "  make check      Regenerate PDFs and fail if their text is not up to date"
+	@echo "  make precommit  Run the pre-commit checks"
 
 pdf:
 	./scripts/generate-pdfs.sh
@@ -12,5 +13,7 @@ pdf:
 check:
 	./scripts/check-pdfs.sh
 
+precommit: check
+
 setup:
-	ln -sf ../../scripts/pre-commit.sh .git/hooks/pre-commit
+	ln -sf ../../scripts/git-hooks/pre-commit .git/hooks/pre-commit
