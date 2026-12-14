@@ -9,4 +9,4 @@ Covered projects include, without limitation, Podplane, Nstance, Netsy, Truster,
 
 The CLA documents in this repository are derived from [Apache Software Foundation contributor agreement templates](https://www.apache.org/licenses/contributor-agreements.html).
 
-For maintainers: run `make setup` to install the pre-commit git hook, `make pdf` to regenerate the PDFs from the Markdown source files, and `make check` to verify they are up to date. PDF generation requires Pandoc and Typst. PDF checking also requires Ghostscript. GitHub Actions verifies the PDFs in each commit are in sync with the relevant Markdown file.
+For maintainers: run `make setup` to install the git hooks, `make pdf` to regenerate the PDFs from the Markdown source files, and `make check` to verify they are up to date. PDF generation requires Pandoc and Typst. PDF checking also requires Ghostscript. GitHub Actions verifies the PDFs in each commit are in sync with the relevant Markdown file.
